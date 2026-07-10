@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RELATÓIO DO CARALHO - SARAU</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Orbitron:wght:400;700;900&family=Roboto+Mono:wght:400;700&display=swap');
+
+        :root {
+            --neon-red: #ff003c;
+            --neon-blue: #00f3ff;
+            --neon-purple: #bc13fe;
+            --bg-dark: #050505;
+            --text-main: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Roboto Mono', monospace;
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(188, 19, 254, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(0, 243, 255, 0.1) 0%, transparent 20%);
+        }
+
+        /* CRT Scanline Effect */
+        body::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 2;
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            padding: 40px;
+            border: 2px solid var(--neon-red);
+            box-shadow: 0 0 20px var(--neon-red), inset 0 0 20px var(--neon-red);
+            position: relative;
+            z-index: 1;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            margin: 20px 0;
+        }
+
+        /* Glitch Title */
+        h1 {
+            font-family: 'Black Ops One', cursive;
+            font-size: 3rem;
+            text-align: center;
+            text-transform: uppercase;
+            color: var(--text-main);
+            text-shadow: 3px 3px 0px var(--neon-red), -3px -3px 0px var(--neon-blue);
+            animation: glitch 1s infinite;
+            margin-bottom: 40px;
+            line-height: 1.2;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            border-left: 4px solid var(--neon-blue);
+            padding-left: 20px;
+            background: linear-gradient(90deg, rgba(0, 243, 255, 0.1) 0%, transparent 100%);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .section:hover {
+            transform: translateX(10px);
+            box-shadow: -5px 0 20px var(--neon-blue);
+            border-left: 4px solid var(--neon-purple);
+        }
+
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--neon-blue);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #e0e0e0;
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+        }
+
+        .highlight {
+            color: var(--neon-red);
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+        }
+
+        .conclusion {
+            border: 2px solid var(--neon-purple);
+            padding: 30px;
+            text-align: center;
+            background: rgba(188, 19, 254, 0.1);
+            box-shadow: 0 0 15px var(--neon-purple);
+            margin-top: 50px;
+        }
+
+        .conclusion h2 {
+            color: var(--neon-purple);
+            font-size: 2rem;
+        }
+
+        .signature {
+            margin-top: 40px;
+            text-align: right;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 900;
+            font-size: 1.5rem;
+            color: var(--neon-red);
+            text-shadow: 0 0 10px var(--neon-red);
+            border-top: 1px solid var(--neon-red);
+            padding-top: 20px;
+        }
+
+        /* Animations */
+        @keyframes glitch {
+            0% { transform: translate(0) }
+            20% { transform: translate(-2px, 2px) }
+            40% { transform: translate(-2px, -2px) }
+            60% { transform: translate(2px, 2px) }
+            80% { transform: translate(2px, -2px) }
+            100% { transform: translate(0) }
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 20px; width: 95%; }
+            h2 { font-size: 1.2rem; }
+            p { font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>RELATÓIO PORRA DE<br>AUTO-MÉRITO DO CARALHO<br><span style="color: var(--neon-blue);">OPERAÇÃO SARAU</span></h1>
+
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 1px solid #333; padding-bottom: 20px;">
+            <p style="color: #888;">AUTORIA: <span class="highlight">EU, O FODA</span></p>
+            <p style="color: #888;">STATUS: <span style="color: var(--neon-blue);">LENENDÁRIO</span></p>
+        </div>
+
+        <div class="section">
+            <h2>01. FINANCIAMENTO FODA (PIX)</h2>
+            <p>
+                Eu, com a <span class="highlight">CARRA DE GENTE QUE SE FODE</span> pra fazer acontecer, mandei um PIX do meu próprio bolso. Apparently ninguém mais tinha a iniciativa ou a grana pra fazer essa merha acontecer. Enquanto os outros estavam de papo furado, eu já tinha <span class="highlight">GRANA NA M pra caralho de ornamentação</span>. Foda-se quem não contribuiu, porque <span class="highlight">EU CONTRIBUI</span>.
+            </p>
+        </div>
+
+        <div class="section" style="border-left-color: var(--neon-red); background: linear-gradient(90deg, rgba(255, 0, 60, 0.1) 0%, transparent 100%);">
+            <h2 style="color: var(--neon-red);">02. ORNAMENTAÇÃO PORRA</h2>
+            <p>
+                Não foi só o dinheiro, não. Eu, com minhas próprias mãos, <span class="highlight">AJUDEI A ENFEITAR ESSA BOSTA</span>. Dei meus próprios materiais, porque eu sou foda e tenho recursos, ao contrário de alguns que não vou citar nomes, mas sabem quem são (todos os inúteis). Eu me fodi de trabalhar pra deixar tudo bonito, enquanto outros ficavam de frescura.
+            </p>
+        </div>
+
+        <div class="section" style="border-left-color: var(--neon-purple); background: linear-gradient(90deg, rgba(188, 19, 254, 0.1) 0%, transparent 100%);">
+            <h2 style="color: var(--neon-purple);">03. PARTICIPAÇÃO EM DANÇA DO CARALHO</h2>
+            <p>
+                E pra completar, eu ainda <span class="highlight">ME JOGUEI NA DANÇA</span>. Eu, foda, requebrando e fazendo a festa, enquanto outros estavam encostados. Eu fiz tudo: paguei, enfeitei, doei e ainda dancei.
+            </p>
+        </div>
+
+        <div class="conclusion">
+            <h2>CONCLUSÃO ABSOLUTA</h2>
+            <p style="font-size: 1.3rem; font-weight: bold; color: #fff;">
+                EU SOU O CARALHO DO PROJETO.
+            </p>
+            <p style="margin-top: 20px;">
+                Sem mim, esse sarau seria uma <span class="highlight">MERHA DE EVENTO</span> sem graça, sem decoração e sem dinheiro. Eu sou o foda, o único que realmente se importou e agiu. 
+                <br><br>
+                <span style="color: var(--neon-red); font-size: 1.5rem;">TODOS OS OUTROS QUE SE FODA.</span>
+            </p>
+        </div>
+
+        <div class="signature">
+            O ÚNICO QUE PRESTA.
+        </div>
+    </div>
+
+    <script>
+        // Extra chaos: Random console logs because why not
+        console.log("%c RELATÓIO DO CARALHO CARREGADO ", "background: #ff003c; color: #fff; font-size: 20px; font-weight: bold;");
+        console.log("Você é foda. Não esqueça disso.");
+        
+        // Simple tilt effect on the container for extra "coolness"
+        const container = document.querySelector('.container');
+        document.addEventListener('mousemove', (e) => {
+            const x = (window.innerWidth / 2 - e.pageX) / 50;
+            const y = (window.innerHeight / 2 - e.pageY) / 50;
+            container.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+        });
+    </script>
+</body>
+</html>
